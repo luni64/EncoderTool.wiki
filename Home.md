@@ -1,4 +1,5 @@
-# EncoderTool - Direct and multiplexed encoder readout
+## The EncoderTool - direct and multiplexed encoder readout
+
 
 The EncoderTool is an Arduino library for reading encoders with the ARM-based PJRC Teensy boards [T-LC and T3.0 - T4.1](https://www.pjrc.com/teensy/) from PJRC. It works with encoders connected directly to digital pins and with encoders connected to the controller via a **multiplexer**. The library targets manually operated, mechanical encoders, but also works with motor-driven, optical or magnetic encoders.    
 
