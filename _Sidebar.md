@@ -1,1 +1,7 @@
-[[Home]]
+[[Home]]  
+[[Quick start guide]]  
+[[Encoder types]]  
+[[Algorithms]]   
+[[Directly connected|Directly connected encoders]]   
+[[Multipexed|Multiplexed encoders]]   
+[[Callbacks]]
