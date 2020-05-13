@@ -6,7 +6,7 @@ The library is listed in the Arduino library manager and can be downloaded from 
 
 The following code shows how to use the library with a standard  (x1 type) mechanical encoder directly connected to digital pins. 
 
-![Simple Encoder 1](image/simpleEnc1.png)
+![Simple Encoder 1](image/SimpleEnc1.png)
 
 We connect the encoder phases A and B to pins 0 and 1 and ground the common encoder pin. For this first test we use the internal pull up resistors of the Teensy to hold the pins high if the encoder switches are open. 
 
