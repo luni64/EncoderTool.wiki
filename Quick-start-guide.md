@@ -4,13 +4,11 @@ The library is listed in the Arduino library manager and can be downloaded from 
 
 ## First test
 
-The following code shows how to use the library with a standard  (x1 type) mechanical encoder directly connected to digital pins. 
+Let's see how to use the library with a standard  (x1 type) mechanical encoder directly connected to digital pins. For the test we simply connect the encoder phases A and B to pins 0 and 1 and ground the common encoder pin as shown in the following schematic. 
 
 ![Simple Encoder 1](image/SimpleEnc1.png)
 
-We connect the encoder phases A and B to pins 0 and 1 and ground the common encoder pin. For this first test we use the internal pull up resistors of the Teensy to hold the pins high if the encoder switches are open. 
-
-To read out the encoder we use the following code
+To read out the encoder we can use the following code: 
 
 ```c++
 #include "EncoderTool.h"
