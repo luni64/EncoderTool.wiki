@@ -8,8 +8,9 @@ Let's see how to use the library with a standard  (x1 type) mechanical encoder d
 
 ![Simple Encoder 1](image/SimpleEnc1.png)
 
-To read out the encoder we can use the following code: 
+### Construction and read out
 
+To construct an encoder and periodically read out its value we can use the following code: 
 ```c++
 #include "EncoderTool.h"
 using namespace EncoderTool;
@@ -36,23 +37,26 @@ void loop()
   }
 ```
 
+### Limiting encoder output
+
 You can restrict the encoder values to some arbitrary interval: 
 ```c++
-\\...
+void setup()
+{
+    encoder.begin(0,1);   
     encoder.setLimits(0,24); 
-\\...
+    \\...
+}
 ```
-In this case the encoder will stop up counting if the value is 24 and stop down counting if the value is 0. 
-
-You can apply cyclic limits. I.e. the value will wrap at the upper or lower bounds: 
-
+In this case the encoder will stop counting up if the current value is 24 and stop counting down if its value is 0. If you need cyclic limits, i.e., you want the value wrap around at the upper or lower bounds you can say: 
 ```c++
 \\...
     encoder.setLimits(0,8,true); 
 \\...
 ```
-I.e. the value will wrap to 0 if your current value is 8 and you count up and it will wrap to 8 if your current value is 0 and you count down. 
+Now the encoder value will wrap to 0 if your current value is 8 and you count up and it will wrap to 8 if your current value is 0 and you count down. 
 
+### Callbacks
 You can also attach callbacks: 
 ```c++
 #include "EncoderTool.h"
@@ -65,7 +69,6 @@ void showValue(int value, int delta)
     Serial.printf("value: %d delta:%d \n" value, delta);
 }
 
-
 void setup()                 
 {
     encoder.begin(0,1);     // Pins 0 and 1, use standard configuration
@@ -76,11 +79,10 @@ elapsedMillis stopwatch = 0;
 
 void loop()
 {
-    encoder.tick();          // call tick as often as possible (2 - 5kHz should be enough)
+    encoder.tick();     // call tick as often as possible (2 - 5kHz should be enough)
 }
 ```
-
-The EncoderTool will invoke the callback on any change of the current value. It will pass in the current value and the difference to the last value. 
+The EncoderTool will invoke the callback on any change of the current value. For your convenience it will pass in the current value and the difference to the last value. 
 
 
 
