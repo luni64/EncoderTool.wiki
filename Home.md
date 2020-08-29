@@ -8,7 +8,8 @@ The underlying algorithms for single (1x) and dual (2x) edge evaluation are comp
 * Basics
    * [[Encoder types]]
    * [[Connecting encoders]]
-   * [[Callbacks]]
+   * [[Quadrature signals and bouncing]]
+   * [[Encoders with detents]]
 * [[Directly connected encoders]]
 * [[Multiplexed Encoders]]
     * [[Using a 74HC165]]
