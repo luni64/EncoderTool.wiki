@@ -26,6 +26,6 @@ Sometimes the detents are placed not *between* the quadrature edges but exactly 
 
 Here a cut out of the ALPS EC11 datasheet showing the different detent types: 
 <br><br>
-<img src="image/alpsEC11.jpg" alt="x2 detents">
+<img src="image/alpsEC11.jpg" alt="alps ec11">
 <br><br>
 
