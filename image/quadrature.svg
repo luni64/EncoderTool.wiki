@@ -22,6 +22,108 @@
   <defs
      id="defs8612">
     <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="marker3025"
+       style="overflow:visible;"
+       inkscape:isstock="true">
+      <path
+         id="path3023"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         transform="scale(0.8) rotate(180) translate(12.5,0)" />
+    </marker>
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible;"
+       id="marker2935"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="Arrow1Lend"
+       inkscape:collect="always">
+      <path
+         transform="scale(0.8) rotate(180) translate(12.5,0)"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         id="path2933" />
+    </marker>
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible;"
+       id="marker2860"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="Arrow1Lend">
+      <path
+         transform="scale(0.8) rotate(180) translate(12.5,0)"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         id="path2858" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="marker2238"
+       style="overflow:visible;"
+       inkscape:isstock="true">
+      <path
+         id="path2236"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         transform="scale(0.8) rotate(180) translate(12.5,0)" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="marker1952"
+       style="overflow:visible;"
+       inkscape:isstock="true"
+       inkscape:collect="always">
+      <path
+         id="path1950"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         transform="scale(0.8) rotate(180) translate(12.5,0)" />
+    </marker>
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible;"
+       id="marker1694"
+       refX="0.0"
+       refY="0.0"
+       orient="auto"
+       inkscape:stockid="Arrow1Lend"
+       inkscape:collect="always">
+      <path
+         transform="scale(0.8) rotate(180) translate(12.5,0)"
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         id="path1692" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0.0"
+       refX="0.0"
+       id="Arrow1Lend"
+       style="overflow:visible;"
+       inkscape:isstock="true"
+       inkscape:collect="always">
+      <path
+         id="path1045"
+         d="M 0.0,0.0 L 5.0,-5.0 L -12.5,0.0 L 5.0,5.0 L 0.0,0.0 z "
+         style="fill-rule:evenodd;stroke:#000000;stroke-width:1pt;stroke-opacity:1;fill:#000000;fill-opacity:1"
+         transform="scale(0.8) rotate(180) translate(12.5,0)" />
+    </marker>
+    <marker
        inkscape:stockid="Arrow2Lstart"
        orient="auto"
        refY="0.0"
@@ -63,6 +165,54 @@
          style="fill-rule:evenodd;stroke-width:0.625;stroke-linejoin:round;stroke:#000a00;stroke-opacity:1;fill:#ffffff;fill-opacity:1"
          id="path9699" />
     </marker>
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="marker1952-0"
+       style="overflow:visible"
+       inkscape:isstock="true"
+       inkscape:collect="always">
+      <path
+         inkscape:connector-curvature="0"
+         id="path1950-5"
+         d="m 0,0 5,-5 -17.5,5 17.5,5 z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000003pt;stroke-opacity:1"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="marker1694-9"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Lend"
+       inkscape:collect="always">
+      <path
+         inkscape:connector-curvature="0"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000003pt;stroke-opacity:1"
+         d="m 0,0 5,-5 -17.5,5 17.5,5 z"
+         id="path1692-4" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow1Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow1Lend-2"
+       style="overflow:visible"
+       inkscape:isstock="true"
+       inkscape:collect="always">
+      <path
+         inkscape:connector-curvature="0"
+         id="path1045-6"
+         d="m 0,0 5,-5 -17.5,5 17.5,5 z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000003pt;stroke-opacity:1"
+         transform="matrix(-0.8,0,0,-0.8,-10,0)" />
+    </marker>
   </defs>
   <sodipodi:namedview
      id="base"
@@ -71,9 +221,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="4.0000001"
-     inkscape:cx="392.12731"
-     inkscape:cy="251.23229"
+     inkscape:zoom="1"
+     inkscape:cx="58.041841"
+     inkscape:cy="-143.5465"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -85,18 +235,8 @@
      inkscape:window-x="1912"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
-     inkscape:snap-global="true">
-    <sodipodi:guide
-       position="150.58131,201.08333"
-       orientation="0,1"
-       id="guide9569"
-       inkscape:locked="false" />
-    <sodipodi:guide
-       position="99.880206,177.40312"
-       orientation="0,1"
-       id="guide2585"
-       inkscape:locked="false" />
-  </sodipodi:namedview>
+     inkscape:snap-global="false"
+     showborder="false" />
   <metadata
      id="metadata8615">
     <rdf:RDF>
@@ -708,5 +848,1094 @@
          x="88.569275"
          y="249.04428"
          style="font-size:3.88055563px;stroke-width:0.26458332">+1 in total</tspan></text>
+    <path
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.39687499;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m -12.934178,296.11535 16.5204057,-10e-6 v -10.45103 h 16.9827833 v 10.45103 h 16.982776 v -10.45103 h 16.982782 v 10.45103 h 15.528221"
+       id="path2583-7"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccccccc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png" />
+    <path
+       sodipodi:nodetypes="cccccccccc"
+       inkscape:connector-curvature="0"
+       id="path2587-2"
+       d="m -13.066465,309.34453 25.144088,-1e-5 v -10.45103 h 16.98278 v 10.45103 h 17.007547 v -10.45103 h 15.345828 v 10.45103 h 18.256252"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#2ff614;stroke-width:0.39687499;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png" />
+    <path
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 3.5862277,296.11534 v 23.28334"
+       id="path2589-0"
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path2591-7"
+       d="m 12.077623,309.34452 v 10.05416"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#2ff614;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       sodipodi:nodetypes="cc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png" />
+    <path
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 20.569011,296.11534 v 23.28334"
+       id="path2593-0"
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path2595-6"
+       d="m 29.060403,309.34452 v 10.05416"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#2ff614;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       sodipodi:nodetypes="cc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png" />
+    <path
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 37.551787,296.11534 v 23.28334"
+       id="path2597-5"
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path2599-3"
+       d="m 46.043179,309.34452 v 10.05416"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#2ff614;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       sodipodi:nodetypes="cc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png" />
+    <path
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 54.534569,296.11534 v 23.28334"
+       id="path2601-5"
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 61.413778,309.34452 v 10.05416"
+       id="path2603-5"
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="2.0955858"
+       y="325.66428"
+       id="text2607-4"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png"><tspan
+         sodipodi:role="line"
+         id="tspan2605-8"
+         x="2.0955858"
+         y="325.66428"
+         style="stroke-width:0.26458332">1</tspan></text>
+    <text
+       id="text2611-5"
+       y="325.66428"
+       x="10.421032"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png"><tspan
+         style="stroke-width:0.26458332"
+         y="325.66428"
+         x="10.421032"
+         id="tspan2609-9"
+         sodipodi:role="line">2</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="18.746479"
+       y="325.66428"
+       id="text2615-5"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png"><tspan
+         sodipodi:role="line"
+         id="tspan2613-1"
+         x="18.746479"
+         y="325.66428"
+         style="stroke-width:0.26458332">3</tspan></text>
+    <text
+       id="text2619-4"
+       y="325.66428"
+       x="27.4461"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png"><tspan
+         style="stroke-width:0.26458332"
+         y="325.66428"
+         x="27.4461"
+         id="tspan2617-6"
+         sodipodi:role="line">4</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="35.710106"
+       y="325.66428"
+       id="text2623-5"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png"><tspan
+         sodipodi:role="line"
+         id="tspan2621-6"
+         x="35.710106"
+         y="325.66428"
+         style="stroke-width:0.26458332">5</tspan></text>
+    <text
+       id="text2627-4"
+       y="325.66428"
+       x="44.129101"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png"><tspan
+         style="stroke-width:0.26458332"
+         y="325.66428"
+         x="44.129101"
+         id="tspan2625-7"
+         sodipodi:role="line">6</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="52.82872"
+       y="325.66428"
+       id="text2631-4"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png"><tspan
+         sodipodi:role="line"
+         id="tspan2629-9"
+         x="52.82872"
+         y="325.66428"
+         style="stroke-width:0.26458332">7</tspan></text>
+    <text
+       id="text2635-0"
+       y="325.66428"
+       x="59.844543"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png"><tspan
+         style="stroke-width:0.26458332"
+         y="325.66428"
+         x="59.844543"
+         id="tspan2633-3"
+         sodipodi:role="line">8</tspan></text>
+    <path
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path2637-56"
+       d="m 70.06279,296.11534 v -10.45103"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path2639-0"
+       d="m 61.413778,309.34452 v 10.05416"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#2ff614;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       sodipodi:nodetypes="cc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path2641-2"
+       d="m 70.06279,296.11534 v 23.28334"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="68.487419"
+       y="325.66428"
+       id="text2645-7"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png"><tspan
+         sodipodi:role="line"
+         id="tspan2643-4"
+         x="68.487419"
+         y="325.66428"
+         style="stroke-width:0.26458332">9</tspan></text>
+    <path
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.39687499;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 70.06279,285.66431 h 8.495308"
+       id="path2647-1"
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="-12.140426"
+       y="294.92471"
+       id="text2651-2"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png"><tspan
+         sodipodi:role="line"
+         id="tspan2649-25"
+         x="-12.140426"
+         y="294.92471"
+         style="stroke-width:0.26458332">A</tspan></text>
+    <text
+       id="text2655-1"
+       y="307.88931"
+       x="-12.140426"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent.png"><tspan
+         style="stroke-width:0.26458332"
+         y="307.88931"
+         x="-12.140426"
+         id="tspan2653-3"
+         sodipodi:role="line">B</tspan></text>
+    <path
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#Arrow1Lend)"
+       d="m -0.28063224,274.41306 v 18.24114"
+       id="path1040"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc"
+       inkscape:export-filename="./detent.png"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
+    <path
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path1690"
+       d="m 34.798492,274.41306 v 18.24114"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker1694)"
+       inkscape:export-filename="./detent.png"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
+    <path
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker1952)"
+       d="m 67.35192,274.41306 v 18.24114"
+       id="path1948"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc"
+       inkscape:export-filename="./detent.png"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="-8.5125341"
+       y="272.95911"
+       id="text2136"
+       inkscape:export-filename="./detent.png"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
+         sodipodi:role="line"
+         id="tspan2134"
+         x="-8.5125341"
+         y="272.95911"
+         style="stroke-width:0.26458332">Detent</tspan></text>
+    <text
+       id="text2140"
+       y="272.95911"
+       x="25.537603"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"
+       inkscape:export-filename="./detent.png"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
+         style="stroke-width:0.26458332"
+         y="272.95911"
+         x="25.537603"
+         id="tspan2138"
+         sodipodi:role="line">Detent</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="58.526653"
+       y="272.95911"
+       id="text2144"
+       inkscape:export-filename="./detent.png"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
+         sodipodi:role="line"
+         id="tspan2142"
+         x="58.526653"
+         y="272.95911"
+         style="stroke-width:0.26458332">Detent</tspan></text>
+    <path
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       sodipodi:nodetypes="cccccccccc"
+       inkscape:connector-curvature="0"
+       id="path2146"
+       d="m 119.81805,309.56693 16.52041,-1e-5 v -10.45103 h 16.98278 v 10.45103 h 16.98277 v -10.45103 h 16.98279 v 10.45103 h 15.52822"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.39687499;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <path
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#2ff614;stroke-width:0.39687499;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 119.68576,322.79611 25.14409,-10e-6 v -10.45103 h 16.98278 v 10.45103 h 17.00755 v -10.45103 h 15.34583 v 10.45103 h 18.25625"
+       id="path2148"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccccccc" />
+    <path
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       inkscape:connector-curvature="0"
+       id="path2150"
+       d="m 136.33846,309.56692 v 23.28334"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1" />
+    <path
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#2ff614;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 144.82985,322.7961 v 10.05416"
+       id="path2152"
+       inkscape:connector-curvature="0" />
+    <path
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       inkscape:connector-curvature="0"
+       id="path2154"
+       d="m 153.32124,309.56692 v 23.28334"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1" />
+    <path
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#2ff614;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 161.81263,322.7961 v 10.05416"
+       id="path2156"
+       inkscape:connector-curvature="0" />
+    <path
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       inkscape:connector-curvature="0"
+       id="path2158"
+       d="m 170.30401,309.56692 v 23.28334"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1" />
+    <path
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#2ff614;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 178.79541,322.7961 v 10.05416"
+       id="path2160"
+       inkscape:connector-curvature="0" />
+    <path
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       inkscape:connector-curvature="0"
+       id="path2162"
+       d="m 187.2868,309.56692 v 23.28334"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1" />
+    <path
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       inkscape:connector-curvature="0"
+       id="path2164"
+       d="m 194.16601,322.7961 v 10.05416"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       sodipodi:nodetypes="cc" />
+    <text
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       id="text2168"
+       y="339.11584"
+       x="134.84781"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"><tspan
+         style="stroke-width:0.26458332"
+         y="339.11584"
+         x="134.84781"
+         id="tspan2166"
+         sodipodi:role="line">1</tspan></text>
+    <text
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="143.17326"
+       y="339.11584"
+       id="text2172"><tspan
+         sodipodi:role="line"
+         id="tspan2170"
+         x="143.17326"
+         y="339.11584"
+         style="stroke-width:0.26458332">2</tspan></text>
+    <text
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       id="text2176"
+       y="339.11584"
+       x="151.4987"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"><tspan
+         style="stroke-width:0.26458332"
+         y="339.11584"
+         x="151.4987"
+         id="tspan2174"
+         sodipodi:role="line">3</tspan></text>
+    <text
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="160.19833"
+       y="339.11584"
+       id="text2180"><tspan
+         sodipodi:role="line"
+         id="tspan2178"
+         x="160.19833"
+         y="339.11584"
+         style="stroke-width:0.26458332">4</tspan></text>
+    <text
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       id="text2184"
+       y="339.11584"
+       x="168.46233"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"><tspan
+         style="stroke-width:0.26458332"
+         y="339.11584"
+         x="168.46233"
+         id="tspan2182"
+         sodipodi:role="line">5</tspan></text>
+    <text
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="176.88133"
+       y="339.11584"
+       id="text2188"><tspan
+         sodipodi:role="line"
+         id="tspan2186"
+         x="176.88133"
+         y="339.11584"
+         style="stroke-width:0.26458332">6</tspan></text>
+    <text
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       id="text2192"
+       y="339.11584"
+       x="185.58095"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"><tspan
+         style="stroke-width:0.26458332"
+         y="339.11584"
+         x="185.58095"
+         id="tspan2190"
+         sodipodi:role="line">7</tspan></text>
+    <text
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="192.59677"
+       y="339.11584"
+       id="text2196"><tspan
+         sodipodi:role="line"
+         id="tspan2194"
+         x="192.59677"
+         y="339.11584"
+         style="stroke-width:0.26458332">8</tspan></text>
+    <path
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 202.81502,309.56692 v -10.45103"
+       id="path2198"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+    <path
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#2ff614;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 194.16601,322.7961 v 10.05416"
+       id="path2200"
+       inkscape:connector-curvature="0" />
+    <path
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 202.81502,309.56692 v 23.28334"
+       id="path2202"
+       inkscape:connector-curvature="0" />
+    <text
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       id="text2206"
+       y="339.11584"
+       x="201.23964"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"><tspan
+         style="stroke-width:0.26458332"
+         y="339.11584"
+         x="201.23964"
+         id="tspan2204"
+         sodipodi:role="line">9</tspan></text>
+    <path
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       inkscape:connector-curvature="0"
+       id="path2208"
+       d="m 202.81502,299.11589 h 8.49531"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.39687499;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+    <text
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       id="text2212"
+       y="308.37628"
+       x="120.61181"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"><tspan
+         style="stroke-width:0.26458332"
+         y="308.37628"
+         x="120.61181"
+         id="tspan2210"
+         sodipodi:role="line">A</tspan></text>
+    <text
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="120.61181"
+       y="321.34088"
+       id="text2216"><tspan
+         sodipodi:role="line"
+         id="tspan2214"
+         x="120.61181"
+         y="321.34088"
+         style="stroke-width:0.26458332">B</tspan></text>
+    <path
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-filename="./detent2.png"
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path2218"
+       d="m 132.4716,287.86464 v 18.24114"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker2935)" />
+    <path
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-filename="./detent2.png"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker2238)"
+       d="m 148.8976,278.89038 v 18.24114"
+       id="path2220"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+    <text
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-filename="./detent2.png"
+       id="text2226"
+       y="286.41068"
+       x="124.23969"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"><tspan
+         style="stroke-width:0.26458332"
+         y="286.41068"
+         x="124.23969"
+         id="tspan2224"
+         sodipodi:role="line">Detent</tspan></text>
+    <text
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-filename="./detent2.png"
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="139.6367"
+       y="277.4364"
+       id="text2230"><tspan
+         sodipodi:role="line"
+         id="tspan2228"
+         x="139.6367"
+         y="277.4364"
+         style="stroke-width:0.26458332">Detent</tspan></text>
+    <g
+       id="g2925"
+       transform="translate(-34.131249,0.13229166)"
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401">
+      <path
+         style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker2860)"
+         d="m 200.10415,287.86464 v 18.24114"
+         id="path2222"
+         inkscape:connector-curvature="0"
+         sodipodi:nodetypes="cc"
+         inkscape:export-filename="./detent.png"
+         inkscape:export-xdpi="249.90401"
+         inkscape:export-ydpi="249.90401" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+         x="191.27888"
+         y="286.41068"
+         id="text2234"
+         inkscape:export-filename="./detent.png"
+         inkscape:export-xdpi="249.90401"
+         inkscape:export-ydpi="249.90401"><tspan
+           sodipodi:role="line"
+           id="tspan2232"
+           x="191.27888"
+           y="286.41068"
+           style="stroke-width:0.26458332">Detent</tspan></text>
+    </g>
+    <path
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path3005"
+       d="m 182.16417,278.89038 v 18.24114"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker2238)"
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
+    <text
+       id="text3013"
+       y="277.4364"
+       x="172.90327"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
+         style="stroke-width:0.26458332"
+         y="277.4364"
+         x="172.90327"
+         id="tspan3011"
+         sodipodi:role="line">Detent</tspan></text>
+    <g
+       transform="translate(-0.86467733,0.13229166)"
+       id="g3021"
+       inkscape:export-filename="./detent2.png"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401">
+      <path
+         inkscape:export-ydpi="249.90401"
+         inkscape:export-xdpi="249.90401"
+         inkscape:export-filename="./detent.png"
+         sodipodi:nodetypes="cc"
+         inkscape:connector-curvature="0"
+         id="path3015"
+         d="m 200.10415,287.86464 v 18.24114"
+         style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker2860)" />
+      <text
+         inkscape:export-ydpi="249.90401"
+         inkscape:export-xdpi="249.90401"
+         inkscape:export-filename="./detent.png"
+         id="text3019"
+         y="286.41068"
+         x="191.27888"
+         style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+         xml:space="preserve"><tspan
+           style="stroke-width:0.26458332"
+           y="286.41068"
+           x="191.27888"
+           id="tspan3017"
+           sodipodi:role="line">Detent</tspan></text>
+    </g>
+    <path
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.39687499;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 2.4473717,384.45807 16.5204063,-1e-5 v -10.45103 h 16.982783 v 10.45103 h 16.982776 v -10.45103 h 16.982782 v 10.45103 h 15.528221"
+       id="path2583-7-2"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cccccccccc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png" />
+    <path
+       sodipodi:nodetypes="cccccccccc"
+       inkscape:connector-curvature="0"
+       id="path2587-2-6"
+       d="m 2.3150847,397.68725 25.1440883,-1e-5 v -10.45103 h 16.98278 v 10.45103 h 17.007547 v -10.45103 h 15.345828 v 10.45103 h 18.256252"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#2ff614;stroke-width:0.39687499;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png" />
+    <path
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 18.967778,384.45806 v 23.28334"
+       id="path2589-0-1"
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path2591-7-5"
+       d="m 27.459173,397.68724 v 10.05416"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#2ff614;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       sodipodi:nodetypes="cc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png" />
+    <path
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 35.950561,384.45806 v 23.28334"
+       id="path2593-0-1"
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path2595-6-2"
+       d="m 44.441953,397.68724 v 10.05416"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#2ff614;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       sodipodi:nodetypes="cc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png" />
+    <path
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 52.933337,384.45806 v 23.28334"
+       id="path2597-5-5"
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path2599-3-3"
+       d="m 61.424729,397.68724 v 10.05416"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#2ff614;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       sodipodi:nodetypes="cc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png" />
+    <path
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 69.916119,384.45806 v 23.28334"
+       id="path2601-5-7"
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 76.795328,397.68724 v 10.05416"
+       id="path2603-5-6"
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="17.477137"
+       y="414.00699"
+       id="text2607-4-9"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png"><tspan
+         sodipodi:role="line"
+         id="tspan2605-8-3"
+         x="17.477137"
+         y="414.00699"
+         style="stroke-width:0.26458332">1</tspan></text>
+    <text
+       id="text2611-5-9"
+       y="414.00699"
+       x="25.802584"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png"><tspan
+         style="stroke-width:0.26458332"
+         y="414.00699"
+         x="25.802584"
+         id="tspan2609-9-2"
+         sodipodi:role="line">2</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="34.128029"
+       y="414.00699"
+       id="text2615-5-5"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png"><tspan
+         sodipodi:role="line"
+         id="tspan2613-1-6"
+         x="34.128029"
+         y="414.00699"
+         style="stroke-width:0.26458332">3</tspan></text>
+    <text
+       id="text2619-4-7"
+       y="414.00699"
+       x="42.827652"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png"><tspan
+         style="stroke-width:0.26458332"
+         y="414.00699"
+         x="42.827652"
+         id="tspan2617-6-4"
+         sodipodi:role="line">4</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="51.09166"
+       y="414.00699"
+       id="text2623-5-4"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png"><tspan
+         sodipodi:role="line"
+         id="tspan2621-6-2"
+         x="51.09166"
+         y="414.00699"
+         style="stroke-width:0.26458332">5</tspan></text>
+    <text
+       id="text2627-4-9"
+       y="414.00699"
+       x="59.510654"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png"><tspan
+         style="stroke-width:0.26458332"
+         y="414.00699"
+         x="59.510654"
+         id="tspan2625-7-6"
+         sodipodi:role="line">6</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="68.210274"
+       y="414.00699"
+       id="text2631-4-2"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png"><tspan
+         sodipodi:role="line"
+         id="tspan2629-9-6"
+         x="68.210274"
+         y="414.00699"
+         style="stroke-width:0.26458332">7</tspan></text>
+    <text
+       id="text2635-0-1"
+       y="414.00699"
+       x="75.226089"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png"><tspan
+         style="stroke-width:0.26458332"
+         y="414.00699"
+         x="75.226089"
+         id="tspan2633-3-6"
+         sodipodi:role="line">8</tspan></text>
+    <path
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path2637-56-4"
+       d="m 85.44434,384.45806 v -10.45103"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path2639-0-0"
+       d="m 76.795328,397.68724 v 10.05416"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#2ff614;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       sodipodi:nodetypes="cc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path2641-2-4"
+       d="m 85.44434,384.45806 v 23.28334"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.4, 0.4;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="83.868965"
+       y="414.00699"
+       id="text2645-7-3"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png"><tspan
+         sodipodi:role="line"
+         id="tspan2643-4-4"
+         x="83.868965"
+         y="414.00699"
+         style="stroke-width:0.26458332">9</tspan></text>
+    <path
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#1c5eff;stroke-width:0.39687499;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 85.44434,374.00703 h 8.495308"
+       id="path2647-1-3"
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="3.2411239"
+       y="383.26743"
+       id="text2651-2-0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png"><tspan
+         sodipodi:role="line"
+         id="tspan2649-25-3"
+         x="3.2411239"
+         y="383.26743"
+         style="stroke-width:0.26458332">A</tspan></text>
+    <text
+       id="text2655-1-1"
+       y="396.23203"
+       x="3.2411239"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"
+       inkscape:export-filename="./detent3.png"><tspan
+         style="stroke-width:0.26458332"
+         y="396.23203"
+         x="3.2411239"
+         id="tspan2653-3-3"
+         sodipodi:role="line">B</tspan></text>
+    <path
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#Arrow1Lend-2)"
+       d="m 19.069668,354.28911 v 18.24114"
+       id="path1040-5"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc"
+       inkscape:export-filename="./detent3.png"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
+    <path
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path1690-3"
+       d="m 52.825877,354.15682 v 18.24114"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker1694-9)"
+       inkscape:export-filename="./detent3.png"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
+    <path
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker1952-0)"
+       d="m 85.247014,354.15682 v 18.24114"
+       id="path1948-2"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc"
+       inkscape:export-filename="./detent3.png"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="10.837766"
+       y="352.83514"
+       id="text2136-1"
+       inkscape:export-filename="./detent3.png"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
+         sodipodi:role="line"
+         id="tspan2134-5"
+         x="10.837766"
+         y="352.83514"
+         style="stroke-width:0.26458332">Detent</tspan></text>
+    <text
+       id="text2140-2"
+       y="352.70285"
+       x="43.564987"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"
+       inkscape:export-filename="./detent3.png"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
+         style="stroke-width:0.26458332"
+         y="352.70285"
+         x="43.564987"
+         id="tspan2138-6"
+         sodipodi:role="line">Detent</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="76.421738"
+       y="352.70285"
+       id="text2144-6"
+       inkscape:export-filename="./detent3.png"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
+         sodipodi:role="line"
+         id="tspan2142-9"
+         x="76.421738"
+         y="352.70285"
+         style="stroke-width:0.26458332">Detent</tspan></text>
   </g>
 </svg>
