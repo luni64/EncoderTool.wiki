@@ -1,6 +1,6 @@
 Manually operated encoders typically generate  quadrature output which consists of two rectangular signals which are phase shifted by 90°. 
 
-<img src="image/quadrature1.png" alt="quadrature signal" width="600">
+<img src="image/quadrature1.png" alt="quadrature signal" >
 
 Each edge of the two phases can be used to generate a count pulse. I.e. one gets 4 counts per signal period. The rotation direction defines if phase A or phase B is leading. 
 
