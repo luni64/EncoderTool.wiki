@@ -15,7 +15,10 @@
    version="1.1"
    id="svg29710"
    inkscape:version="0.92.3 (2405546, 2018-03-11)"
-   sodipodi:docname="single.svg">
+   sodipodi:docname="single.svg"
+   inkscape:export-filename="./single.png"
+   inkscape:export-xdpi="249.90401"
+   inkscape:export-ydpi="249.90401">
   <defs
      id="defs29704">
     <marker
@@ -134,9 +137,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.98994949"
-     inkscape:cx="797.94206"
-     inkscape:cy="509.68329"
+     inkscape:zoom="0.7"
+     inkscape:cx="914.86507"
+     inkscape:cy="569.07445"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -144,7 +147,7 @@
      inkscape:guide-bbox="true"
      inkscape:window-width="1920"
      inkscape:window-height="1017"
-     inkscape:window-x="-8"
+     inkscape:window-x="1912"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
      showborder="false">
@@ -162,7 +165,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -172,21 +175,27 @@
      id="layer1">
     <path
        style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#Arrow1Mend)"
-       d="m 124.17749,79.524481 v -4.877667"
+       d="m 124.17749,68.411974 v -4.877667"
        id="path30370"
        inkscape:connector-curvature="0"
-       sodipodi:nodetypes="cc" />
+       sodipodi:nodetypes="cc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <circle
-       cy="79.902298"
+       cy="68.789787"
        cx="124.17516"
        id="circle30389"
        style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        r="0.96886468"
        inkscape:transform-center-x="11.43378"
-       inkscape:transform-center-y="-1.7008929" />
+       inkscape:transform-center-y="-1.7008929"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <g
-       transform="translate(62.573673,15.774532)"
-       id="g30437">
+       transform="translate(62.573673,4.6620283)"
+       id="g30437"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401">
       <path
          style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
          d="m 53.453905,105.50138 c -1.360503,-2.35646 -2.720959,-4.71284 -4.081362,-7.069126"
@@ -349,8 +358,10 @@
        style="stroke-width:0.40000001;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none"
        inkscape:transform-center-y="0.37797619"
        inkscape:transform-center-x="-7.1815476"
-       transform="rotate(-90,73.40861,93.221516)"
-       id="g30443">
+       transform="rotate(-90,67.852367,87.665273)"
+       id="g30443"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401">
       <path
          sodipodi:nodetypes="cc"
          style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
@@ -368,9 +379,11 @@
     <g
        style="stroke-width:0.40000001;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none"
        id="g30449"
-       transform="rotate(-90,81.676839,84.953286)"
+       transform="rotate(-90,76.120596,79.397043)"
        inkscape:transform-center-x="-7.1815476"
-       inkscape:transform-center-y="0.37797619">
+       inkscape:transform-center-y="0.37797619"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401">
       <path
          sodipodi:nodetypes="cc"
          inkscape:connector-curvature="0"
@@ -389,14 +402,18 @@
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path30451"
-       d="m 116.01531,80.004678 h 16.54869"
-       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+       d="m 116.01531,68.892171 h 16.54869"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        inkscape:connector-curvature="0"
        id="path30461"
-       d="m 116.02748,98.253722 h 47.80373"
+       d="m 116.02748,87.141215 h 47.80373"
        style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       sodipodi:nodetypes="cc" />
+       sodipodi:nodetypes="cc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <circle
        inkscape:transform-center-y="-1.7008929"
        inkscape:transform-center-x="11.43378"
@@ -404,72 +421,92 @@
        style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="circle30463"
        cx="115.9372"
-       cy="98.178329" />
+       cy="87.065819"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 132.3277,101.57101 h 30.51133"
+       d="m 132.3277,90.458497 h 30.51133"
        id="path30465"
        inkscape:connector-curvature="0"
-       sodipodi:nodetypes="cc" />
+       sodipodi:nodetypes="cc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <rect
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.47904131;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect29712"
        width="23.475315"
        height="52.911194"
        x="158.56259"
-       y="78.111282" />
+       y="66.998772"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 115.9916,96.911947 v 10.123623"
+       d="m 115.9916,85.79944 v 10.123584"
        id="path30471"
        inkscape:connector-curvature="0"
-       sodipodi:nodetypes="cc" />
+       sodipodi:nodetypes="cc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 132.3277,101.07962 v 7.08029"
+       d="m 132.3277,89.967107 v 7.080251"
        id="path30473"
-       inkscape:connector-curvature="0" />
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <circle
-       cy="101.44341"
+       cy="90.330917"
        cx="132.41782"
        id="circle30475"
        style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        r="0.96886468"
        inkscape:transform-center-x="11.43378"
-       inkscape:transform-center-y="-1.7008929" />
+       inkscape:transform-center-y="-1.7008929"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        inkscape:connector-curvature="0"
        id="path30479"
-       d="m 124.31293,129.97209 v 3.74177"
-       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+       d="m 124.31293,118.85952 v 3.74177"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 122.3948,133.7801 h 3.74177"
+       d="m 122.3948,122.66753 h 3.74177"
        id="path30483"
        inkscape:connector-curvature="0"
        inkscape:transform-center-x="-5.2207961"
-       inkscape:transform-center-y="-1.6536458" />
+       inkscape:transform-center-y="-1.6536458"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="-117.82814"
+       x="-106.71566"
        y="171.82469"
        id="text30487"
-       transform="rotate(-90)"><tspan
+       transform="rotate(-90)"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
          sodipodi:role="line"
          id="tspan30485"
-         x="-117.82814"
+         x="-106.71566"
          y="171.82469"
          style="stroke-width:0.26458332">Controller</tspan></text>
     <text
        id="text30491"
-       y="72.27066"
-       x="118.60183"
+       y="66.449814"
+       x="111.23129"
        style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       xml:space="preserve"><tspan
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
          style="stroke-width:0.26458332"
-         y="72.27066"
-         x="118.60183"
+         y="66.449814"
+         x="111.23129"
          id="tspan30489"
          sodipodi:role="line">VCC</tspan></text>
     <path
@@ -477,7 +514,9 @@
        inkscape:connector-curvature="0"
        id="path30625"
        d="m 124.46133,173.20512 v -4.87767"
-       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker30731)" />
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker30731)"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <circle
        inkscape:transform-center-y="1.7008928"
        inkscape:transform-center-x="11.43378"
@@ -486,10 +525,14 @@
        id="circle30631"
        cx="124.16273"
        cy="-226.9572"
-       transform="scale(1,-1)" />
+       transform="scale(1,-1)"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <g
        id="g30679"
-       transform="matrix(1,0,0,-1,62.573673,288.43913)">
+       transform="matrix(1,0,0,-1,62.573673,288.43913)"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401">
       <path
          inkscape:original-d="m 53.453905,105.50138 c -1.360191,-2.35664 -2.720644,-4.71302 -4.081362,-7.069126"
          inkscape:path-effect="#path-effect30267"
@@ -655,7 +698,9 @@
        transform="matrix(0,1,1,0,-19.812917,140.22935)"
        inkscape:transform-center-x="-7.1815476"
        inkscape:transform-center-y="-0.37797523"
-       style="stroke-width:0.40000001;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none">
+       style="stroke-width:0.40000001;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401">
       <path
          inkscape:connector-curvature="0"
          id="path30681"
@@ -675,7 +720,9 @@
        inkscape:transform-center-x="-7.1815476"
        transform="matrix(0,1,1,0,-3.2764576,140.22935)"
        id="g30691"
-       style="stroke-width:0.40000001;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none">
+       style="stroke-width:0.40000001;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401">
       <path
          style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
          d="m 61.846355,135.60416 24.662944,0.23624"
@@ -695,13 +742,17 @@
        d="m 116.01649,226.85481 h 16.54751"
        id="path30693"
        inkscape:connector-curvature="0"
-       sodipodi:nodetypes="cc" />
+       sodipodi:nodetypes="cc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        sodipodi:nodetypes="cc"
        style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        d="m 116.02748,206.4683 h 47.80373"
        id="path30697"
-       inkscape:connector-curvature="0" />
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <circle
        cy="-206.39439"
        cx="115.9372"
@@ -710,31 +761,41 @@
        r="0.96886468"
        inkscape:transform-center-x="11.43378"
        inkscape:transform-center-y="1.7008928"
-       transform="scale(1,-1)" />
+       transform="scale(1,-1)"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path30701"
        d="m 132.3277,209.01074 h 30.51133"
-       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <rect
        y="176.47958"
        x="158.56259"
        height="52.911194"
        width="23.475315"
        id="rect30703"
-       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.47904131;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.47904131;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path30707"
        d="m 115.9916,205.71421 v -10.12364"
-       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        inkscape:connector-curvature="0"
        id="path30709"
        d="m 132.3277,202.60487 v -7.0803"
-       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <circle
        inkscape:transform-center-y="1.7008928"
        inkscape:transform-center-x="11.43378"
@@ -743,26 +804,34 @@
        id="circle30711"
        cx="132.41782"
        cy="-208.81787"
-       transform="scale(1,-1)" />
+       transform="scale(1,-1)"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        d="m 124.1637,227.61069 v 3.74177"
        id="path30715"
-       inkscape:connector-curvature="0" />
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        inkscape:transform-center-y="-1.6536468"
        inkscape:transform-center-x="-5.2207961"
        inkscape:connector-curvature="0"
        id="path30719"
        d="m 122.24557,231.4187 h 3.74177"
-       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <text
        transform="rotate(-90)"
        id="text30723"
        y="171.82469"
        x="-216.19644"
        style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       xml:space="preserve"><tspan
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
          style="stroke-width:0.26458332"
          y="171.82469"
          x="-216.19644"
@@ -771,28 +840,32 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       x="119.7633"
-       y="167.07521"
-       id="text30727"><tspan
+       x="111.63681"
+       y="173.12283"
+       id="text30727"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
          sodipodi:role="line"
          id="tspan30725"
-         x="119.7633"
-         y="167.07521"
+         x="111.63681"
+         y="173.12283"
          style="stroke-width:0.26458332">VCC</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:2.77519703px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.14867127"
-       x="-124.53419"
+       x="-113.42169"
        y="142.32796"
        id="text31235"
        transform="rotate(-90)"
        inkscape:transform-center-x="-10.549266"
-       inkscape:transform-center-y="23.140323"><tspan
+       inkscape:transform-center-y="23.140323"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
          sodipodi:role="line"
          id="tspan31233"
-         x="-124.53419"
+         x="-113.42169"
          y="142.32796"
-         style="stroke-width:0.14867127">Encoder 1</tspan></text>
+         style="stroke-width:0.14867127">Encoder</tspan></text>
     <text
        inkscape:transform-center-y="23.140323"
        inkscape:transform-center-x="-10.549266"
@@ -801,12 +874,14 @@
        y="142.01848"
        x="-193.08882"
        style="font-style:normal;font-weight:normal;font-size:2.77519703px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.14867127"
-       xml:space="preserve"><tspan
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
          style="stroke-width:0.14867127"
          y="142.01848"
          x="-193.08882"
          id="tspan31241"
-         sodipodi:role="line">Encoder 1</tspan></text>
+         sodipodi:role="line">Encoder</tspan></text>
     <g
        inkscape:transform-center-y="0.37797619"
        inkscape:transform-center-x="-7.1815476"
@@ -815,7 +890,9 @@
        style="stroke-width:0.40000001;stroke-linecap:round;stroke-miterlimit:4;stroke-dasharray:none" />
     <g
        transform="matrix(1,0,0,-1,176.27028,288.54745)"
-       id="g31535">
+       id="g31535"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401">
       <path
          style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
          d="m 53.453905,105.50138 c -1.360503,-2.35646 -2.720959,-4.71284 -4.081362,-7.069126"
@@ -981,33 +1058,43 @@
        id="path31537"
        d="m 229.5351,204.58429 h 47.99273"
        style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       sodipodi:nodetypes="cc" />
+       sodipodi:nodetypes="cc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        d="m 245.82942,201.86634 h 30.70622"
        id="path31539"
        inkscape:connector-curvature="0"
-       sodipodi:nodetypes="cc" />
+       sodipodi:nodetypes="cc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <rect
        style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.47904131;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        id="rect31541"
        width="23.475315"
        height="52.911194"
        x="272.2594"
-       y="177.23631" />
+       y="177.23631"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        sodipodi:nodetypes="cc"
        style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
        d="m 246.02431,201.88185 0,-5.72688"
        id="path31543"
-       inkscape:connector-curvature="0" />
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
        x="-216.95319"
        y="285.52151"
        id="text31555"
-       transform="rotate(-90)"><tspan
+       transform="rotate(-90)"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
          sodipodi:role="line"
          id="tspan31553"
          x="-216.95319"
@@ -1021,49 +1108,59 @@
        id="text31559"
        transform="rotate(-90)"
        inkscape:transform-center-x="-10.549266"
-       inkscape:transform-center-y="23.140323"><tspan
+       inkscape:transform-center-y="23.140323"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
          sodipodi:role="line"
          id="tspan31557"
          x="-193.23724"
          y="255.18074"
-         style="stroke-width:0.14867127">Encoder 1</tspan></text>
+         style="stroke-width:0.14867127">Encoder</tspan></text>
     <path
        inkscape:connector-curvature="0"
        id="path31565"
        d="m 229.72087,204.47123 v -8.47659"
        style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       sodipodi:nodetypes="cc" />
+       sodipodi:nodetypes="cc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker-end:url(#marker32039)"
        d="m 238.01691,174.26346 v -4.87767"
        id="path32029"
        inkscape:connector-curvature="0"
-       sodipodi:nodetypes="cc" />
+       sodipodi:nodetypes="cc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <text
        id="text32035"
-       y="168.13353"
-       x="233.31909"
+       y="173.04723"
+       x="224.81462"
        style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       xml:space="preserve"><tspan
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
          style="stroke-width:0.26458332"
-         y="168.13353"
-         x="233.31909"
+         y="173.04723"
+         x="224.81462"
          id="tspan32033"
          sodipodi:role="line">VCC</tspan></text>
     <text
        id="text32208"
-       y="216.66458"
-       x="139.39694"
+       y="200.09387"
+       x="140.73329"
        style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:4px;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       xml:space="preserve"><tspan
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
          style="font-size:3.52777767px;line-height:4px;stroke-width:0.26458332"
-         y="216.66458"
-         x="139.39694"
+         y="200.09387"
+         x="140.73329"
          sodipodi:role="line"
          id="tspan32206">pinMode:</tspan><tspan
          style="font-size:3.52777767px;line-height:4px;stroke-width:0.26458332"
-         y="221.07004"
-         x="139.39694"
+         y="204.49933"
+         x="140.73329"
          sodipodi:role="line"
          id="tspan32212">INPUT</tspan></text>
     <text
@@ -1071,7 +1168,9 @@
        style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:4px;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
        x="231.77444"
        y="212.41235"
-       id="text32218"><tspan
+       id="text32218"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
          id="tspan32214"
          sodipodi:role="line"
          x="231.77444"
@@ -1084,41 +1183,47 @@
          style="font-size:3.52777767px;line-height:4px;stroke-width:0.26458332">INPUT_PULLDOWN</tspan></text>
     <text
        id="text32224"
-       y="91.244522"
-       x="244.26674"
+       y="79.062935"
+       x="235.71411"
        style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:4px;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
        xml:space="preserve"
        inkscape:transform-center-x="43.089286"
-       inkscape:transform-center-y="11.339287"><tspan
+       inkscape:transform-center-y="11.339287"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
          style="font-size:3.52777767px;line-height:4px;stroke-width:0.26458332"
-         y="91.244522"
-         x="244.26674"
+         y="79.062935"
+         x="235.71411"
          sodipodi:role="line"
          id="tspan32220">pinMode:</tspan><tspan
          style="font-size:3.52777767px;line-height:4px;stroke-width:0.26458332"
-         y="95.649979"
-         x="244.26674"
+         y="83.468391"
+         x="235.71411"
          sodipodi:role="line"
          id="tspan32222">INPUT_PULLUP</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:4px;font-family:sans-serif;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
        x="141.29077"
-       y="91.213524"
-       id="text32230"><tspan
+       y="80.101013"
+       id="text32230"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
          id="tspan32226"
          sodipodi:role="line"
          x="141.29077"
-         y="91.213524"
+         y="80.101013"
          style="font-size:3.52777767px;line-height:4px;text-align:start;text-anchor:start;stroke-width:0.26458332">pinMode:</tspan><tspan
          id="tspan32228"
          sodipodi:role="line"
          x="141.29077"
-         y="95.61898"
+         y="84.50647"
          style="font-size:3.52777767px;line-height:4px;text-align:start;text-anchor:start;stroke-width:0.26458332">INPUT</tspan></text>
     <g
        id="g32282"
-       transform="translate(177.47843,15.774532)">
+       transform="translate(177.47843,4.6620283)"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401">
       <path
          inkscape:original-d="m 53.453905,105.50138 c -1.360191,-2.35664 -2.720644,-4.71302 -4.081362,-7.069126"
          inkscape:path-effect="#path-effect30267"
@@ -1280,56 +1385,72 @@
     <path
        sodipodi:nodetypes="cc"
        style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 230.93224,98.253722 h 47.80373"
+       d="m 230.93224,87.141215 h 47.80373"
        id="path32298"
-       inkscape:connector-curvature="0" />
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path32302"
-       d="m 247.23246,101.57101 h 30.51133"
-       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+       d="m 247.23246,90.458497 h 30.51133"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <rect
-       y="78.111282"
+       y="66.998772"
        x="273.46735"
        height="52.911194"
        width="23.475315"
        id="rect32304"
-       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.47904131;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.47904131;stroke-linecap:square;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        sodipodi:nodetypes="cc"
        inkscape:connector-curvature="0"
        id="path32306"
-       d="m 230.89636,98.234864 v 8.800706"
-       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+       d="m 230.89636,87.122357 v 8.800667"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        inkscape:connector-curvature="0"
        id="path32308"
-       d="m 247.23245,101.50484 v 6.65507"
+       d="m 247.23245,90.392327 v 6.655031"
        style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       sodipodi:nodetypes="cc" />
+       sodipodi:nodetypes="cc"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 239.21769,129.97209 v 3.74177"
+       d="m 239.21769,118.85952 v 3.74177"
        id="path32312"
-       inkscape:connector-curvature="0" />
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <path
        inkscape:transform-center-y="-1.6536458"
        inkscape:transform-center-x="-5.2207961"
        inkscape:connector-curvature="0"
        id="path32314"
-       d="m 237.29956,133.7801 h 3.74177"
-       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1" />
+       d="m 237.29956,122.66753 h 3.74177"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401" />
     <text
        transform="rotate(-90)"
        id="text32318"
        y="286.72946"
-       x="-117.82814"
+       x="-106.71566"
        style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
-       xml:space="preserve"><tspan
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
          style="stroke-width:0.26458332"
          y="286.72946"
-         x="-117.82814"
+         x="-106.71566"
          id="tspan32316"
          sodipodi:role="line">Controller</tspan></text>
     <text
@@ -1338,13 +1459,98 @@
        transform="rotate(-90)"
        id="text32326"
        y="256.09879"
-       x="-124.53419"
+       x="-113.42169"
        style="font-style:normal;font-weight:normal;font-size:2.77519703px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.14867127"
-       xml:space="preserve"><tspan
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
          style="stroke-width:0.14867127"
          y="256.09879"
-         x="-124.53419"
+         x="-113.42169"
          id="tspan32324"
-         sodipodi:role="line">Encoder 1</tspan></text>
+         sodipodi:role="line">Encoder</tspan></text>
+    <text
+       id="text8571"
+       y="58.670658"
+       x="113.53314"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"><tspan
+         style="stroke-width:0.26458332"
+         y="63.176556"
+         x="113.53314"
+         id="tspan8569"
+         sodipodi:role="line" /></text>
+    <text
+       id="text8579"
+       y="154.40953"
+       x="117.11356"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
+         style="fill:#0000ff;stroke-width:0.26458332"
+         y="154.40953"
+         x="117.11356"
+         id="tspan8577"
+         sodipodi:role="line">Common VCC, </tspan><tspan
+         style="fill:#0000ff;stroke-width:0.26458332"
+         y="160.58315"
+         x="117.11356"
+         sodipodi:role="line"
+         id="tspan8581">using external pulldowns</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="234.92865"
+       y="51.37326"
+       id="text8587"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
+         sodipodi:role="line"
+         id="tspan8583"
+         x="234.92865"
+         y="51.37326"
+         style="fill:#0000ff;stroke-width:0.26458332">Common ground, </tspan><tspan
+         id="tspan8585"
+         sodipodi:role="line"
+         x="234.92865"
+         y="57.546871"
+         style="fill:#0000ff;stroke-width:0.26458332">using internal pullups</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="230.50635"
+       y="154.40953"
+       id="text8604"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
+         sodipodi:role="line"
+         id="tspan8600"
+         x="230.50635"
+         y="154.40953"
+         style="fill:#0000ff;stroke-width:0.26458332">Common VCC, </tspan><tspan
+         id="tspan8602"
+         sodipodi:role="line"
+         x="230.50635"
+         y="160.58315"
+         style="fill:#0000ff;stroke-width:0.26458332">using internall pulldowns</tspan></text>
+    <text
+       id="text8610"
+       y="51.37326"
+       x="121.91389"
+       style="font-style:normal;font-weight:normal;font-size:4.93888855px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       xml:space="preserve"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
+         style="fill:#0000ff;stroke-width:0.26458332"
+         y="51.37326"
+         x="121.91389"
+         id="tspan8606"
+         sodipodi:role="line">Common ground, </tspan><tspan
+         style="fill:#0000ff;stroke-width:0.26458332"
+         y="57.546871"
+         x="121.91389"
+         sodipodi:role="line"
+         id="tspan8608">using external pullups</tspan></text>
   </g>
 </svg>
