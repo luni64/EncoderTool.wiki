@@ -15,7 +15,7 @@
    version="1.1"
    id="svg29710"
    inkscape:version="0.92.3 (2405546, 2018-03-11)"
-   sodipodi:docname="single.svg"
+   sodipodi:docname="connection.svg"
    inkscape:export-filename="./single.png"
    inkscape:export-xdpi="249.90401"
    inkscape:export-ydpi="249.90401">
@@ -138,7 +138,7 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="0.7"
-     inkscape:cx="914.86507"
+     inkscape:cx="682.72221"
      inkscape:cy="569.07445"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
@@ -165,7 +165,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title />
+        <dc:title></dc:title>
       </cc:Work>
     </rdf:RDF>
   </metadata>
