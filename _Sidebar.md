@@ -1,9 +1,17 @@
-[[Home]]\
-[[Quick start guide]]\
-[[Connecting Encoders]]
-[[Encoder types]]\
-[[Algorithms]]\
-[[Directly connected|Directly connected encoders]]\
-[[Multipexed|Multiplexed encoders]]\
-[[Limited Range|Limiting encoder output]]\
-[[Callbacks]]
+[[Home]]
+
+[[Quick start guide]]
+
+**Basics**
+* [[Encoder types]]
+* [[Connecting Encoders]]
+* [[Quadrature signals and bouncing]]
+* [[Encoders with detents]]
+
+[[Directly connected encoders]]
+
+[[Multipexed|Multiplexed encoders]]
+
+[[Reference]]
+* [[Limited Range|Limiting encoder output]]
+* [[Callbacks]]
