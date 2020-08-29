@@ -29,3 +29,5 @@ Here a cut out of the ALPS EC11 datasheet showing the different detent types:
 <img src="image/alpsEC11.jpg" alt="alps ec11">
 <br><br>
 
+The encoders in the left column are x2 type encoders with their detents at stable positions of phase A and phase B. The encoders in the middle column are x2 types where the detents sit on the edge of the phase B. The datasheet explicitly mentions that at the detent position the stability for the B signal can not be guaranteed. 
+
