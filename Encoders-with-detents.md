@@ -10,7 +10,7 @@ Most often the detents are placed at rotational positions where both switches ar
 Therefore the standard counting algorithm would return a change of 4 counts between detents. Those encoders are sometimes called x4-type. The advantage of this configuration is that at the stable detent position both switches are open and no current flows through the pull up resistors. The disadvantage is, that you can only use one quarter of the available pulses. 
 
 ## x2 Type encoders
-You also find encoders which place their detents at every second count pulse (x2 type). The advantage is the increased resolution, the disadvantage is that at the detent position always one switch is closed. 
+One can also find encoders which place their detents at every second count pulse (x2 type). The advantage is the increased resolution, the disadvantage is that at the detent position always one switch is closed. The standard counting algorithm will give increments of 2 between detents. 
 
 <br><br>
 <img src="image/detent2.png" alt="x2 detents" width=350 >
@@ -24,4 +24,8 @@ Sometimes the detents are placed not *between* the quadrature edges but exactly 
 <br><br>
 
 
+Here a cut out of the ALPS EC11 datasheet showing the different detent types: 
+<br><br>
+<img src="image/alpsEC11.jpg" alt="x2 detents">
+<br><br>
 
