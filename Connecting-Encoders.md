@@ -2,6 +2,6 @@ Encoders can be connected as shown in the image above. I.e., you connect the two
 
 Usually, you don't need the external pull up/down resistors. You can use the built in ones instead.
 
-<img src="image/connection.png" alt="connecting encoders" width="500">
+<img src="image/connection.png" alt="connecting encoders" width="600">
 
 
