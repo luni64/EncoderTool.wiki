@@ -1,14 +1,14 @@
 Manually operated encoders typically generate  quadrature output which consists of two rectangular signals which are phase shifted by 90°.
-
+<br><br>
 <img src="image/quadrature.png" alt="quadrature signal" width=500 >
-
+<br><br>
 Each edge of the two phases can be used to generate a count pulse. I.e. one gets 4 counts per signal period. The rotation direction defines if phase A or phase B is leading.
 
 
 The graph above shows that at each transition only one signal changes its state. Or, for a mechanical encoder: only one switch is operated. Counting algorithms take advantage of this fact and, if implemented correctly, can provide an absolutely bounce free encoder position. Basically this works since at a transition only one switch is operated and will bounce. The other one has a stable state. Thus, the counter interprets the bouncing as rapid up/down counts but after the bouncing stops it will always end up at the correct position. Libraries like the standard [Encoder library](https://github.com/PaulStoffregen/Encoder) do exactly this.
-
-<img src="image/bounce1.png" alt="bouncing" width="600">
-
+<br><br>
+<img src="image/bounce1.png" alt="bouncing" width="500">
+<br><br>
 At a first glance it looks like it is necessary to not miss any of the bounce pulses to get the correct result. Some libraries therefore use pin change interrupts to make sure to catch all bounce pulses.
 
 ### Interrupt based algorithms vs polling algorithms
