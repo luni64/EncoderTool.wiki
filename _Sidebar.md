@@ -8,4 +8,4 @@
 * [[Quadrature signals and bouncing]]
 * [[Encoders with detents]]
 
-[[**Reference**]]
+[[Reference]]
