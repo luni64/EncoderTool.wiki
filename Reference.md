@@ -129,7 +129,7 @@ void setup()
 ```
 [Back](#content)
 
-# Attaching a callback
+## Attaching a callback
 In addition to callbacks for the dedicated encoders you can also attach a callback which will be invoked if any of the multiplexed encoders changes:
 ```c++
 void globalCallback(unsigned enc_idx, int value, int delta)
