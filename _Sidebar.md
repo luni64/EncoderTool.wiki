@@ -8,6 +8,4 @@
 * [[Quadrature signals and bouncing]]
 * [[Encoders with detents]]
 
-[[Reference]]
-* [[Limited Range|Limiting encoder output]]
-* [[Callbacks]]
+[[**Reference**]]
