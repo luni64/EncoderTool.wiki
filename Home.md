@@ -4,17 +4,13 @@ The EncoderTool is an Arduino library for reading encoders with the ARM-based PJ
 
 The underlying algorithms for single (1x) and dual (2x) edge evaluation are completely insensitive to contact bounce. The 4x algorithm is mainly used for mechanical encoders without detents or for bounce free high resolution encoders. 
 
-* [[Quick start guide]]
-* Basics
+* **[[Quick start guide]]**
+* **Basics**
    * [[Encoder types]]
    * [[Connecting encoders]]
    * [[Quadrature signals and bouncing]]
    * [[Encoders with detents]]
-* [[Directly connected encoders]]
-* [[Multiplexed Encoders]]
-    * [[Using a 74HC165]]
-    * [[Using the A/D MUX Breakout CD74HC4067]]
 
-* [[Used algorithms]]
-
+* **[[Reference]]**
+    
 Please note: , for high speed encoders specialized libraries like the [QUAD-Encoder-Library](https://github.com/mjs513/Teensy-4.x-Quad-Encoder-Library)  from  [mjs513](https://github.com/mjs513)  might be a better choice.
