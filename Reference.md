@@ -71,10 +71,10 @@ class Menu
     void begin(){
         encoder.begin(0, 1);
         encoder.setLimits(0, 2, true);
-        encoder.attachCallback([this](int v, int d) { displayText(v, d); }); // attach member function
+        encoder.attachCallback([this](int v, int d) { displayText(v); }); // attach member function
     }
 
-    void displayText(int value, int delta){
+    void displayText(int value){
         switch (value){
             case 0: Serial.println("First");  break;
             case 1: Serial.println("Second"); break;
