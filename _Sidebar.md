@@ -7,5 +7,6 @@
 * [[Connecting Encoders]]
 * [[Quadrature signals and bouncing]]
 * [[Encoders with detents]]
+* [[Interrupts vs polling]]
 
 **[[Reference]]**
