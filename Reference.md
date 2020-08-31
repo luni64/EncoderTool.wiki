@@ -4,7 +4,7 @@
   * [Getting and setting the position counter](#getting-and-setting-the-position-counter)  
   * [Limiting the count range](#limiting-the-count-range)
   * [Attaching callbacks](#attaching-callbacks)
-* **Multiplexed encoders**
+* [Multiplexed encoders](#multiplexed-encoders)
   * Construction
     * [74xx165 based multiplexer](#74xx165-based-multiplexer)
     * [CD4067 based multiplexer](#cd4067-based-multiplexer)
@@ -18,7 +18,10 @@
 ## Construction
 
 ```c++
-EncoderTool::Encoder enc1, enc2, enc3, enc4, enc5;
+using namespace EncoderTool;
+
+Encoder enc1, enc2, enc3;  // Interrupt based encoder see 
+PollEncoder enc4, enc5;    // Polling encoder, please call corresponding tick() functions as often as possible, e.g. in loop
 
 void setup()
 {
@@ -41,8 +44,9 @@ encoder.setValue(0);          // set the counter to a position
 
 ## Limiting the count range
 ```c++
-encoder.setLimits(3, 13);      // limits the count range to [3..13]
-encoder.setLimits(0, 12, true) // cyclic count range from [0..12] 
+encoder1.setLimits(3, 13);            // limits the count range to [3..13]
+encoder2.setLimits(0, 12, true);      // cyclic count range from [0..12] 
+encoder3.setLimits(-1999, 2000, true) // limit a 4000ppr encoder for easy angle calculation: float angle = (180.0f/2000.0f)*encoder3.getValue();
 ```
 [Back](#content)
 
@@ -59,9 +63,48 @@ void setup()
   encoder2.attachCallback([](int p, int delta){Serial.println(p);}) // lambda expression callback
 }
 ```
+Embedd an encoder in a user class:
+```c++
+class Menu
+{
+ public:
+    void begin(){
+        encoder.begin(0, 1);
+        encoder.setLimits(0, 2, true);
+        encoder.attachCallback([this](int v, int d) { displayText(v, d); }); // attach member function
+    }
+
+    void displayText(int value, int delta){
+        switch (value){
+            case 0: Serial.println("First");  break;
+            case 1: Serial.println("Second"); break;
+            case 2: Serial.println("Third");  break;
+            default: break; // can never happen
+        }
+    }
+
+ protected:
+    Encoder encoder;
+};
+//-----------
+
+Menu testMenu;
+
+void setup(){
+    testMenu.begin();
+}
+
+void loop(){
+}
+
+```
+
 [Back](#content)
 
 # Multiplexed encoders
+
+See here https://github.com/luni64/EncoderTool/tree/master/extras for schematics and boards.
+
 ## Construction
 #### 74xx165 based multiplexer
 ```c++
