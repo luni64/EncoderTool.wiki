@@ -65,8 +65,7 @@ void setup()
 elapsedMillis stopwatch = 0;
 
 void loop()
-{
-    encoder.tick();     // call tick as often as possible (2 - 5kHz should be enough)
+{   
 }
 ```
 The EncoderTool will invoke the callback on any change of the current value. For your convenience it will pass in the current value and the difference to the last value.
