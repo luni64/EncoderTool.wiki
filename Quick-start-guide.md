@@ -26,8 +26,6 @@ elapsedMillis stopwatch = 0;
 
 void loop()
 {
-    encoder.tick();                 // call tick as often as possible (2 - 5kHz should be enough)
-
     if(stopwatch > 250)             // print value every 250ms
     {
         int p = encoder.getValue(); // get current value
