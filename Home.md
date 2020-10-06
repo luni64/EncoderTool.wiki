@@ -4,7 +4,14 @@ The EncoderTool is an Arduino library for reading encoders with the ARM-based PJ
 
 The underlying algorithms for single (1x) and dual (2x) edge evaluation are completely insensitive to contact bounce. The 4x algorithm is mainly used for mechanical encoders without detents or for bounce free high resolution encoders. 
 
-Please note: , for high speed encoders specialized libraries like the [QUAD-Encoder-Library](https://github.com/mjs513/Teensy-4.x-Quad-Encoder-Library)  from  [mjs513](https://github.com/mjs513)  might be a better choice.
+For high speed encoders specialized libraries like the [QUAD-Encoder-Library](https://github.com/mjs513/Teensy-4.x-Quad-Encoder-Library)  from  [mjs513](https://github.com/mjs513)  might be a better choice.
+
+----
+
+**Please note:\
+The EncoderTool needs a current version of Bounce2 installed. Unfortunately the one which ships with Teensyduino (1.53) is a bit outdated and needs to be replaced.**
+
+----
 
 * **[[Quick start guide]]**
 * **Basics**
