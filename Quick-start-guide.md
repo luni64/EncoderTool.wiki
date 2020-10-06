@@ -2,6 +2,8 @@
 
 The library is listed in the Arduino library manager and can be downloaded from there. Alternatively, you can clone it directly to your library folder or use the zip files provided at the [releases section of the repository](https://github.com/luni64/EncoderTool/releases).
 
+**Make sure you have a current version of Bounce2 installed (v2.53 or newer). The one shipping with the current Teensyduino 1.53 is too old.** 
+
 ## First test
 
 Let's see how to use the library with a standard mechanical encoder connected directly to digital pins. For the test we simply connect the encoder phases A and B to pins 0 and 1 and ground the common encoder pin as shown in the following schematic.
