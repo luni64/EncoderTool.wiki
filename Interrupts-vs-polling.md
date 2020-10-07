@@ -12,6 +12,7 @@ As always, both methods have their advantages and disadvantages:
 The EncoderTool provides classes for both strategies: 
 
 **Interrupt based:**
+
 ```c++
 EncoderTool::Encoder encoder;  // interrupt based encoder
 
@@ -26,6 +27,7 @@ void loop()
     delay(100);
 }
 ```
+Please note: For the Teensy-LC not all pins are interrupt capable. Please check the pin-out card.
 
 **Polling:**
 ```c++
