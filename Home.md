@@ -8,11 +8,6 @@ For high speed encoders specialized libraries like the [QUAD-Encoder-Library](ht
 
 ----
 
-**Please note:**   
-The EncoderTool needs a current version of Bounce2 installed. Unfortunately, the one which ships with Teensyduino (1.53) is a bit outdated and needs to be replaced. https://github.com/thomasfredericks/Bounce2
-
-----
-
 * **[[Quick start guide]]**
 * **Basics**
    * [[Encoder types]]
