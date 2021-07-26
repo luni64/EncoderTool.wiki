@@ -223,7 +223,7 @@
      inkscape:pageshadow="2"
      inkscape:zoom="1"
      inkscape:cx="58.041841"
-     inkscape:cy="-143.5465"
+     inkscape:cy="296.45349"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -842,7 +842,10 @@
        style="font-style:normal;font-weight:normal;font-size:3.88055563px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
        x="88.569275"
        y="249.04428"
-       id="text2847"><tspan
+       id="text2847"
+       inkscape:export-filename=".\bounce1.png"
+       inkscape:export-xdpi="249.90401"
+       inkscape:export-ydpi="249.90401"><tspan
          sodipodi:role="line"
          id="tspan2845"
          x="88.569275"
